@@ -1,7 +1,7 @@
 /** Public project links shown in the footer and on the contact page. */
 export const site = {
-  repoUrl: "https://github.com/nv8v/Balagh",
-  issuesUrl: "https://github.com/nv8v/Balagh/issues",
+  repoUrl: "https://github.com/0xVariant/Balagh",
+  issuesUrl: "https://github.com/0xVariant/Balagh/issues",
   /** Date shown as "last updated" on the privacy and terms pages. */
   legalUpdated: "2026-12-09",
 } as const;
