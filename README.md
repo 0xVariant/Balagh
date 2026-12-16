@@ -44,7 +44,7 @@ Les technologies utilisées dans le développement du projet seront présentées
 
 | Profil | Nom | Rôle |
 |:---:|:---:|---|
-| <img src="https://github.com/nv8v.png" width="60" height="60" style="border-radius:50%"> | Saad El-Manyani | Gestion de projet |
+| <img src="https://github.com/0xVariant.png" width="60" height="60" style="border-radius:50%"> | Saad El-Manyani | Gestion de projet |
 | <img src="https://github.com/RachidStoreMA.png" width="60" height="60" style="border-radius:50%"> | Aala Ayoub | Presentation de projet |
 | <img src="https://github.com/EH-Mohamed.png" width="60" height="60" style="border-radius:50%"> | Mohamed ELharrims | Developeur |
 | <img src="https://github.com/benguadomar.png" width="60" height="60" style="border-radius:50%"> | Omar bneguade | UI/UX Design |
